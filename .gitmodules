@@ -1,0 +1,3 @@
+[submodule "libs/makeup_engine"]
+	path = libs/makeup_engine
+	url = https://github.com/sarafayiom/AI_Makeup_Strategies-Try-on.git

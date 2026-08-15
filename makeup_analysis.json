@@ -1,0 +1,452 @@
+{
+  "face_analysis": {
+    "success": true,
+    "face_detected": true,
+    "face_shape": {
+      "shape": "Oval",
+      "votes": {},
+      "ratios": {
+        "face_length_to_width": 0.7698029236023052,
+        "jaw_to_cheekbone_ratio": 0.5573227686463619,
+        "forehead_to_jaw_ratio": 1.7992901509023242
+      },
+      "confidence": 0.4
+    },
+    "eyes": {
+      "left_eye": {
+        "geo_shape": "Almond",
+        "eye_type": "Hooded",
+        "size": "Small",
+        "corner_direction": "Neutral",
+        "opening": 0.22340464132958687,
+        "width": 0.13384354570388063,
+        "height": 0.02990126932225562
+      },
+      "right_eye": {
+        "geo_shape": "Almond",
+        "eye_type": "Hooded",
+        "size": "Small",
+        "corner_direction": "Upturned",
+        "opening": 0.23594345677044282,
+        "width": 0.13500119218088222,
+        "height": 0.03185264795128823
+      },
+      "inter_eye_ratio": 1.250806584963411,
+      "symmetry": "Symmetrical"
+    },
+    "brows": {
+      "thickness": "Thick",
+      "length": "Short",
+      "shape": "Soft Arch",
+      "position": "Normal",
+      "spacing": "Wide",
+      "symmetry": "Symmetrical"
+    },
+    "lips": {
+      "volume": "Medium",
+      "balance": "Lower Fuller",
+      "width": "Narrow",
+      "symmetry": "Symmetrical",
+      "cupid_bow": "Soft",
+      "corners": "Upturned"
+    },
+    "nose": {
+      "shape": "Short",
+      "width": "Wide",
+      "bridge": "Straight"
+    },
+    "measurements": {
+      "image_width": 736,
+      "image_height": 1177
+    },
+    "error": null
+  },
+  "skin_analysis": {
+    "success": true,
+    "skin_depth": "Fair",
+    "undertone": "Warm",
+    "skin_type": "Normal",
+    "color_lab": {
+      "L": 68.23529411764706,
+      "a": 11.0,
+      "b": 15.0
+    },
+    "color_rgb": [
+      196,
+      159,
+      140
+    ],
+    "color_hex": "#c49f8c",
+    "confidence": 0.8500000000000001
+  },
+  "expert_output": {
+    "eyes": {
+      "left": {
+        "category": {
+          "category": "Hooded",
+          "name_ar": "العين المبطّنة (Hooded)",
+          "goal": "تم اختيار تقنية الكات كريز الوهمي (Floating/Illusion Crease) برسم ظل اصطناعي فوق الطية الطبيعية للجفن، لخلق عمق بصري يقلل من بروز التبطينة ويجعل الجفن الثابت يبدو كجفن متحرك واسع، مع استبعاد الآيلاينر الكلاسيكي لأنه ينكسر تحت الجلد المترهل"
+        },
+        "plan": {
+          "style": "كت كريز فاخر بتقنية جناح حريري دقيق",
+          "texture": "لمسة ساتان / لامعة",
+          "lashes": "رموش طويلة وكثيفة فاخرة",
+          "eyeliner": "آيلاينر حريري",
+          "eyeshadow_arrow_target": "eyelid",
+          "eyeliner_arrow_target": "eyeliner",
+          "mascara_arrow_target": "lashes"
+        }
+      },
+      "right": {
+        "category": {
+          "category": "Hooded",
+          "name_ar": "العين المبطّنة (Hooded)",
+          "goal": "تم اختيار تقنية الكات كريز الوهمي (Floating/Illusion Crease) برسم ظل اصطناعي فوق الطية الطبيعية للجفن، لخلق عمق بصري يقلل من بروز التبطينة ويجعل الجفن الثابت يبدو كجفن متحرك واسع، مع استبعاد الآيلاينر الكلاسيكي لأنه ينكسر تحت الجلد المترهل"
+        },
+        "plan": {
+          "style": "كت كريز فاخر بتقنية جناح حريري دقيق",
+          "texture": "لمسة ساتان / لامعة",
+          "lashes": "رموش طويلة وكثيفة فاخرة",
+          "eyeliner": "آيلاينر حريري",
+          "eyeshadow_arrow_target": "eyelid",
+          "eyeliner_arrow_target": "eyeliner",
+          "mascara_arrow_target": "lashes"
+        }
+      }
+    },
+    "brows": {
+      "correction": {
+        "arch_type": "قوس طبيعي",
+        "arch_position": "وضعية طبيعية",
+        "tail_direction": "طبيعي",
+        "tail_weight": "طبيعي",
+        "visual_purpose": "متوازن تشريحياً ولا يحتاج تصحيح"
+      },
+      "style": {
+        "style": "فخامة وجرأة",
+        "technique": "دقة وجرأة في الرسم",
+        "product": "لاينر ومحدد حواجب",
+        "color_intensity": "قوي وجريء",
+        "appearance": "رفع درامي فاخر",
+        "arrow_target": "brows"
+      },
+      "color": null,
+      "recommendation": null
+    },
+    "lips": {
+      "shape": {
+        "category": "Lower Thin",
+        "name_ar": "شفة سفلى أرق نسبياً",
+        "correction": "موازنة النسبة",
+        "technique": "رسم الخط أسفل الحد الطبيعي للشفة السفلى",
+        "reason": "لضمان التماثل بين الشفتين",
+        "arrow_target": "lip_border"
+      },
+      "color": {
+        "undertone": "Warm",
+        "palette": "أساس ذهبي/خوخي",
+        "colors_summary": "درجات مرجانية وخوخية",
+        "lipstick_shades": [
+          {
+            "name": "خوخي ناعم (Soft Peach)",
+            "hex": "#FFB7B2",
+            "rgb": [
+              255,
+              183,
+              178
+            ]
+          },
+          {
+            "name": "مرجاني مشرق (Bright Coral)",
+            "hex": "#FF7F50",
+            "rgb": [
+              255,
+              127,
+              80
+            ]
+          },
+          {
+            "name": "مشمشي دافئ (Warm Apricot)",
+            "hex": "#FBCEB1",
+            "rgb": [
+              251,
+              206,
+              177
+            ]
+          }
+        ],
+        "lip_liners": [
+          {
+            "name": "محدد خوخي بني (Peach Nude Liner)",
+            "hex": "#D18B70",
+            "rgb": [
+              209,
+              139,
+              112
+            ]
+          },
+          {
+            "name": "محدد مرجاني غامق (Deep Coral Liner)",
+            "hex": "#C85A32",
+            "rgb": [
+              200,
+              90,
+              50
+            ]
+          }
+        ]
+      },
+      "occasion": {
+        "occasion": "wedding",
+        "style": "شفاه فاخرة وممتلئة",
+        "product": "أحمر شفاه غني مع طبقة لمعان توضع عمودياً بمنتصف الشفة فقط",
+        "texture": "لامع (بالمنتصف فقط، فوق طبقة أساس غنية)",
+        "opacity": 100
+      },
+      "recommendation": {
+        "shape": "Lower Thin",
+        "colors": "درجات مرجانية وخوخية",
+        "occasion": "wedding",
+        "complete": true
+      }
+    },
+    "nose": {
+      "shape": {
+        "shape": "Short",
+        "name_ar": "الأنف القصير",
+        "goal": "خلق إيحاء بالطول عبر تعريف هيكل العظم",
+        "technique": "يوضع كونتور كامل على جانبي الأنف من الحاجب حتى الطرف، مع هاياليت على طرف الأنف تماماً",
+        "reason": "لإعطاء إيحاء بالطول، يُستخدم كونتور بطول كامل لتعريف الهيكل العظمي"
+      },
+      "map": {
+        "contour": "بطول كامل، من بداية الحاجب حتى الطرف على الجانبين",
+        "contour_arrow_target": [
+          "nose_contour_left",
+          "nose_contour_right"
+        ],
+        "highlight": "يوضع مباشرة على طرف الأنف (تقنية الإظهار للأمام)",
+        "highlight_arrow_target": "nose_bridge",
+        "tip_shading": "لا يوجد — الطرف يُبرَز بالهاياليت وليس بالتظليل",
+        "tip_arrow_target": "nose_tip"
+      },
+      "contour": {
+        "product": "بيج ذهبي فاتح",
+        "reason": "يميل للذهبي الفاتح، يمنح نحتاً طبيعياً"
+      },
+      "highlight": {
+        "tone": "عاجي",
+        "method": "يُنتج بالمزج بين لون البشرة الأساسي والأبيض"
+      },
+      "recommendation": {
+        "shape": "Short",
+        "product": "بيج ذهبي فاتح",
+        "highlight": "عاجي",
+        "complete": true
+      }
+    },
+    "face": {
+      "shape": {
+        "shape": "Oval",
+        "name_ar": "الوجه البيضاوي (Face Oval)",
+        "goal": "الحفاظ على التوازن المثالي مع تفادي مظهر الوجه الغارق"
+      },
+      "sculpt": {
+        "placement": "استبدال الكونتور الداكن ببرونز دافئ خفيف جداً، بدمج دائري في مركز الخد",
+        "purpose": "منع ظهور \"الوجه الغارق\" وإعطاء حيوية بدل النحت الحاد",
+        "arrow_target": "face_contour"
+      },
+      "blush": {
+        "placement": "في مركز الخد بدمج ناعم جداً باتجاه الأذن",
+        "purpose": "إعطاء حجم حيوي للخدود النحيفة",
+        "arrow_target": "cheeks"
+      },
+      "highlight": {
+        "placement": "لمسة بسيطة جداً على جسر الأنف بنفس لون البلاشر",
+        "purpose": "توحيد الإضاءة وتفادي مظهر النحول الزائد",
+        "arrow_target": "face_highlight"
+      },
+      "color": {
+        "base_color": "خوخي ذهبي",
+        "palette": "أساس دافئ"
+      },
+      "texture": {
+        "finish": "مخملي غني / براق",
+        "transparency": null,
+        "description": "تحديد وصبغة كاملة عالية الدقة مناسبة للتصوير والفلاش"
+      },
+      "recommendation": {
+        "shape": "Oval",
+        "color": "خوخي ذهبي",
+        "occasion": "wedding",
+        "complete": true
+      }
+    },
+    "foundation": {
+      "shade": {
+        "range": "فاتحة ذهبية",
+        "descriptor": "درجة فاتحة ذهبية الميل",
+        "hex": "#ce9166",
+        "rgb": [
+          206,
+          145,
+          102
+        ]
+      },
+      "formula": {
+        "primary": "أساس سائل بلمسة ساتان",
+        "texture": "ساتان",
+        "coverage": "متوسطة",
+        "reason": "يمنح مظهراً طبيعياً متوازناً دون الحاجة لتصحيح كبير"
+      },
+      "concealer": {
+        "descriptor": "درجة أفتح من الأساس بدرجة واحدة",
+        "reason": "لتفتيح منطقة تحت العين وتصحيح الهالات",
+        "hex": "#d59b73",
+        "rgb": [
+          213,
+          155,
+          115
+        ]
+      },
+      "primer": {
+        "type": "برايمر منعّم ومقلّص للمسام",
+        "function": "تنعيم الملمس وتحضير سطح موحد للأساس"
+      },
+      "setting": {
+        "method": "بودرة خفيفة + رذاذ تثبيت",
+        "technique": "تثبيت عام متوازن",
+        "reason": "للحفاظ على المظهر الطبيعي طوال اليوم"
+      },
+      "recommendation": {
+        "shade_range": "فاتحة ذهبية",
+        "formula": "أساس سائل بلمسة ساتان",
+        "complete": true
+      }
+    }
+  },
+  "occasion": "wedding",
+  "eyeshadow_palettes": {
+    "Neutral Palette": [
+      {
+        "role": "Highlight",
+        "hex": "#FFF7EB",
+        "rgb": [
+          255,
+          247,
+          235
+        ],
+        "hue": 18
+      },
+      {
+        "role": "Highlight",
+        "hex": "#D2C8AD",
+        "rgb": [
+          210,
+          200,
+          173
+        ],
+        "hue": 22
+      },
+      {
+        "role": "Highlight",
+        "hex": "#C3AE99",
+        "rgb": [
+          195,
+          174,
+          153
+        ],
+        "hue": 15
+      },
+      {
+        "role": "Base",
+        "hex": "#C8AE7A",
+        "rgb": [
+          200,
+          174,
+          122
+        ],
+        "hue": 20
+      },
+      {
+        "role": "Base",
+        "hex": "#B4A24A",
+        "rgb": [
+          180,
+          162,
+          74
+        ],
+        "hue": 25
+      },
+      {
+        "role": "Base",
+        "hex": "#DCDC79",
+        "rgb": [
+          220,
+          220,
+          121
+        ],
+        "hue": 30
+      },
+      {
+        "role": "Sculpt",
+        "hex": "#5A4938",
+        "rgb": [
+          90,
+          73,
+          56
+        ],
+        "hue": 15
+      },
+      {
+        "role": "Sculpt",
+        "hex": "#8C5B3A",
+        "rgb": [
+          140,
+          91,
+          58
+        ],
+        "hue": 12
+      },
+      {
+        "role": "Sculpt",
+        "hex": "#463025",
+        "rgb": [
+          70,
+          48,
+          37
+        ],
+        "hue": 10
+      },
+      {
+        "role": "Accent",
+        "hex": "#E6DA9E",
+        "rgb": [
+          230,
+          218,
+          158
+        ],
+        "hue": 25
+      },
+      {
+        "role": "Accent",
+        "hex": "#B49566",
+        "rgb": [
+          180,
+          149,
+          102
+        ],
+        "hue": 18
+      },
+      {
+        "role": "Accent",
+        "hex": "#BEBE5D",
+        "rgb": [
+          190,
+          190,
+          93
+        ],
+        "hue": 30
+      }
+    ]
+  }
+}
