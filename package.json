@@ -1,6 +1,9 @@
 {
   "dependencies": {
+<<<<<<< HEAD
     "@gradio/client": "^2.5.0",
+=======
+>>>>>>> upstream/main
     "react-router-dom": "^7.18.2"
   }
 }
