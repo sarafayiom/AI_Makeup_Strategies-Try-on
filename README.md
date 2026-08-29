@@ -15,12 +15,7 @@ An end-to-end Computer Vision and Deep Learning framework designed for virtual m
 ---
 
 ##  Screenshots & Demonstration
-
-| Virtual Makeup Application | Foundation Swatches Engine |
-| :---: | :---: |
-| ![Virtual Try-on Interface](assets/screenshot_makeup_tryon.jpg) | ![Foundation Engine](assets/screenshot_foundation_swatches.jpg) |
-
-*Note: Ensure to place your UI screenshots inside an `assets/` directory in the repository or update image paths accordingly.*
+![Uploading Screenshot (4422).png…]()
 
 ---
 
