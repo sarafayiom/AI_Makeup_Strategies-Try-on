@@ -14,27 +14,27 @@ An end-to-end Computer Vision and Deep Learning framework designed for virtual m
 
 ---
 
-## 📸 Screenshots & Demonstration
+##  Screenshots & Demonstration
 
 <table>
   <tr>
     <td align="center" width="50%">
       <b>Virtual Try-On System</b><br><br>
-      <img src="https://github.com/user-attachments/assets/4eb457e2-1f69-408b-a7b8-ce2b1e492a25" width="100%" alt="Virtual Try-On">
+      <img src="https://github.com/user-attachments/assets/4eb457e2-1f69-408b-a7b8-ce2b1e492a25" width="100%" alt="Virtual Try-On System">
     </td>
     <td align="center" width="50%">
-      <b>Foundation Swatches Engine</b><br><br>
+      <b>Foundation Swatches & Finishes</b><br><br>
       <img src="https://github.com/user-attachments/assets/eb0b4f9a-f8ce-4025-a09b-697268a1edca" width="100%" alt="Foundation Swatches Engine">
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <b>Product Recommendations</b><br><br>
-      <img src="https://github.com/user-attachments/assets/7c7bbc52-cff9-4591-bdf3-e6e1449ae182" width="100%" alt="Product Recommendations">
+      <b>Outfit Analysis & Matching</b><br><br>
+      <img src="https://github.com/user-attachments/assets/7c7bbc52-cff9-4591-bdf3-e6e1449ae182" width="100%" alt="Outfit Analysis">
     </td>
     <td align="center" width="50%">
-      <b>Shade Catalog & Details</b><br><br>
-      <img src="https://github.com/user-attachments/assets/9d2f79fe-0b85-4038-a91a-a350a0ab4e3e" width="100%" alt="Shade Catalog">
+      <b>Smart Cosmetic Recommendations</b><br><br>
+      <img src="https://github.com/user-attachments/assets/9d2f79fe-0b85-4038-a91a-a350a0ab4e3e" width="100%" alt="Cosmetic Recommendations">
     </td>
   </tr>
   <tr>
@@ -45,7 +45,6 @@ An end-to-end Computer Vision and Deep Learning framework designed for virtual m
   </tr>
 </table>
 
----
 ---
 
 ## 📁 Project Structure
@@ -108,5 +107,5 @@ pip install -r requirements.txt
 
 4. **Start the server:**
 ```bash
-python app.py
+python frontend/app.py
 ```
