@@ -308,7 +308,7 @@ function MakeupRequest() {
           </section>
 
           {/* =============================== FACE ANALYSIS ================================ */}
-          <section className="details-card">
+         {/* <section className="details-card">
             <div className="section-title">
               <span className="section-icon"> ✨ </span>
               <div>
@@ -397,7 +397,7 @@ function MakeupRequest() {
               </div>
             </div>
           </section>
-
+*/}
           {/* =============================== SKIN ANALYSIS ================================ */}
           <section className="details-card">
             <div className="section-title">

@@ -1260,13 +1260,19 @@ def handle_apply(face_image_rgb, clothes_image_rgb, occasion_input):
     full_status = f"{status}\n{json_msg}"
     
     try:
+        # 1. حساب المسار المطلق لمجلد المشروع الحالي
+        BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+        dataset_absolute_path = os.path.join(BASE_DIR, "makeup_data.json")
+
+        # 2. تمرير المسارات المطلقة بدقة للـ Matcher
         matcher = DynamicMakeupMatcher(
-            analysis_json_path=json_path, dataset_json_path="makeup_data.json"
+            analysis_json_path=json_path,
+            dataset_json_path=dataset_absolute_path
         )
         results = matcher.get_recommendations(top_n_per_category=3)
         recom_html = generate_recommendations_html(results)
     except Exception as e:
-        recom_html = f"<p>Unable to load recommendations: {e}</p>"
+        recom_html = f"<p style='color: red; text-align: center;'>Unable to load recommendations: {e}</p>"
         
     return (
         before_rgb,

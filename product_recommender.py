@@ -25,9 +25,48 @@ def calculate_color_distance(hex1, hex2):
     return math.sqrt(sum((a - b) ** 2 for a, b in zip(rgb1, rgb2)))
 
 class DynamicMakeupMatcher:
-    def __init__(self,
-                 analysis_json_path=os.path.join(BASE_DIR, "makeup_analysis.json"),
-                 dataset_json_path=os.path.join(BASE_DIR, "makeup_data.json")):
+    def __init__(self, analysis_json_path=None, dataset_json_path=None):
+        # 1. تحديد مسارات البحث المحتملة للملفات
+        possible_dirs = [
+            BASE_DIR,                             # نفس مجلد الملف الحالي
+            os.getcwd(),                          # مجلد العمل الحالي للتشغيل (Current Working Directory)
+            os.path.join(BASE_DIR, ".."),         # المجلد الأب (إذا كان الملف داخل subfolder)
+            os.path.join(BASE_DIR, "data"),       # مجلد data فرعي
+        ]
+
+        def resolve_path(provided_path, default_filename):
+            if provided_path and os.path.exists(provided_path):
+                return provided_path
+            
+            # البحث عن الملف في المسارات المحتملة
+            for directory in possible_dirs:
+                full_path = os.path.abspath(os.path.join(directory, default_filename))
+                if os.path.exists(full_path):
+                    return full_path
+            
+            # في حال لم يتم العثور عليه، نعيد المسار المباشر ليظهر خطأ واضح ومُفصّل
+            return os.path.join(BASE_DIR, default_filename)
+
+        # 2. حل مسار كل ملف
+        analysis_json_path = resolve_path(analysis_json_path, "makeup_analysis.json")
+        dataset_json_path = resolve_path(dataset_json_path, "makeup_data.json")
+
+        # 3. التحقق وإعطاء رسالة خطأ تشخيصية واضحة تشمل المسار المطلق
+        if not os.path.exists(dataset_json_path):
+            raise FileNotFoundError(
+                f"[Error 2] لم يتم العثور على 'makeup_data.json'.\n"
+                f"الكود يبحث في المسار المطلق التالية: {dataset_json_path}\n"
+                f"مجلد العمل الحالي هو: {os.getcwd()}"
+            )
+
+        if not os.path.exists(analysis_json_path):
+            raise FileNotFoundError(
+                f"[Error 2] لم يتم العثور على 'makeup_analysis.json'.\n"
+                f"الكود يبحث في المسار المطلق التالية: {analysis_json_path}\n"
+                f"مجلد العمل الحالي هو: {os.getcwd()}"
+            )
+
+        # 4. فتح الملفات بحرص مع معالجة استثناءات الترميز أو التنسيق
         with open(analysis_json_path, 'r', encoding='utf-8') as f:
             self.analysis = json.load(f)
 
@@ -49,9 +88,11 @@ class DynamicMakeupMatcher:
 
         lips_section = expert.get('lips') or {}
         lips_color = lips_section.get('color') or {}
+
         for shade in lips_color.get('lipstick_shades') or []:
             if isinstance(shade, dict) and shade.get('hex'):
                 targets['lipstick'].append({'target_name': shade.get('name'), 'hex': shade.get('hex')})
+
         for liner in lips_color.get('lip_liners') or []:
             if isinstance(liner, dict) and liner.get('hex'):
                 targets['lip_liner'].append({'target_name': liner.get('name'), 'hex': liner.get('hex')})
@@ -59,11 +100,11 @@ class DynamicMakeupMatcher:
         face_section = expert.get('face') or {}
         blush_info = face_section.get('blush') or {}
         color_details = blush_info.get('color_details') or {}
-        
         primary = color_details.get('primary') or {}
+
         if primary.get('hex'):
             targets['blush'].append({'target_name': primary.get('name'), 'hex': primary.get('hex')})
-            
+
         for shade in color_details.get('shades') or []:
             if isinstance(shade, dict) and shade.get('hex'):
                 targets['blush'].append({'target_name': shade.get('name'), 'hex': shade.get('hex')})
@@ -111,10 +152,8 @@ class DynamicMakeupMatcher:
                 if not product_colors:
                     continue
 
-                # معالجة تنسيق السعر بدقة
                 price_val = product.get('price')
                 price_sign = product.get('price_sign') or '$'
-                
                 if price_val in [None, '', 0, '0', '0.0', 0.0]:
                     formatted_price = "Not available"
                 else:
@@ -131,7 +170,6 @@ class DynamicMakeupMatcher:
                             continue
 
                         distance = calculate_color_distance(target_hex, prod_hex)
-
                         category_matches.append({
                             'product_id': product.get('id'),
                             'brand': product.get('brand'),

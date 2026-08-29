@@ -334,164 +334,126 @@
   },
   "occasion": "wedding",
   "eyeshadow_palettes": {
-    "Monochromatic": [
+    "Neutral Palette": [
       {
-        "role": "Base",
-        "hex": "#5E8CA0",
+        "role": "Highlight",
+        "hex": "#FFF0FA",
         "rgb": [
-          94,
-          140,
-          160
+          255,
+          240,
+          250
         ],
-        "hue": 99
+        "hue": 160
       },
       {
         "role": "Highlight",
-        "hex": "#AFD9EB",
+        "hex": "#F0DDE3",
         "rgb": [
-          175,
-          217,
-          235
+          240,
+          221,
+          227
         ],
-        "hue": 99
-      },
-      {
-        "role": "Sculpt",
-        "hex": "#223B46",
-        "rgb": [
-          34,
-          59,
-          70
-        ],
-        "hue": 99
-      }
-    ],
-    "Analogous": [
-      {
-        "role": "Base",
-        "hex": "#677AC3",
-        "rgb": [
-          103,
-          122,
-          195
-        ],
-        "hue": 114
+        "hue": 170
       },
       {
         "role": "Highlight",
-        "hex": "#85CDCB",
-        "rgb": [
-          133,
-          205,
-          203
-        ],
-        "hue": 89
-      },
-      {
-        "role": "Sculpt",
-        "hex": "#2D203C",
-        "rgb": [
-          45,
-          32,
-          60
-        ],
-        "hue": 134
-      }
-    ],
-    "Split-Complementary": [
-      {
-        "role": "Base",
-        "hex": "#AA6B77",
-        "rgb": [
-          170,
-          107,
-          119
-        ],
-        "hue": 174
-      },
-      {
-        "role": "Highlight",
-        "hex": "#6DB0CD",
-        "rgb": [
-          109,
-          176,
-          205
-        ],
-        "hue": 99
-      },
-      {
-        "role": "Sculpt",
-        "hex": "#322D19",
-        "rgb": [
-          50,
-          45,
-          25
-        ],
-        "hue": 24
-      }
-    ],
-    "Triadic": [
-      {
-        "role": "Base",
-        "hex": "#B969A1",
-        "rgb": [
-          185,
-          105,
-          161
-        ],
-        "hue": 159
-      },
-      {
-        "role": "Highlight",
-        "hex": "#EBC6B8",
-        "rgb": [
-          235,
-          198,
-          184
-        ],
-        "hue": 8
-      },
-      {
-        "role": "Sculpt",
-        "hex": "#475526",
-        "rgb": [
-          71,
-          85,
-          38
-        ],
-        "hue": 39
-      }
-    ],
-    "Earth Colors": [
-      {
-        "role": "Base",
-        "hex": "#8C5B55",
-        "rgb": [
-          140,
-          91,
-          85
-        ],
-        "hue": 3
-      },
-      {
-        "role": "Highlight",
-        "hex": "#C39686",
+        "hex": "#C39DBD",
         "rgb": [
           195,
-          150,
-          134
+          157,
+          189
         ],
-        "hue": 8
+        "hue": 155
+      },
+      {
+        "role": "Base",
+        "hex": "#E6A7C6",
+        "rgb": [
+          230,
+          167,
+          198
+        ],
+        "hue": 165
+      },
+      {
+        "role": "Base",
+        "hex": "#BE82AA",
+        "rgb": [
+          190,
+          130,
+          170
+        ],
+        "hue": 160
+      },
+      {
+        "role": "Base",
+        "hex": "#B4788C",
+        "rgb": [
+          180,
+          120,
+          140
+        ],
+        "hue": 170
       },
       {
         "role": "Sculpt",
-        "hex": "#642121",
+        "hex": "#5A3A45",
         "rgb": [
-          100,
-          33,
-          33
+          90,
+          58,
+          69
         ],
-        "hue": 0
+        "hue": 170
+      },
+      {
+        "role": "Sculpt",
+        "hex": "#6E3A5D",
+        "rgb": [
+          110,
+          58,
+          93
+        ],
+        "hue": 160
+      },
+      {
+        "role": "Sculpt",
+        "hex": "#46282D",
+        "rgb": [
+          70,
+          40,
+          45
+        ],
+        "hue": 175
+      },
+      {
+        "role": "Accent",
+        "hex": "#E683B4",
+        "rgb": [
+          230,
+          131,
+          180
+        ],
+        "hue": 165
+      },
+      {
+        "role": "Accent",
+        "hex": "#D26F90",
+        "rgb": [
+          210,
+          111,
+          144
+        ],
+        "hue": 170
+      },
+      {
+        "role": "Accent",
+        "hex": "#DC63B4",
+        "rgb": [
+          220,
+          99,
+          180
+        ],
+        "hue": 160
       }
     ]
   }
